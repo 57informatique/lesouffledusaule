@@ -1,0 +1,21 @@
+{
+  "index": [
+    "mod_section_3_col_services",
+    "mod_section_chiffres_cles",
+    "mod_section_cards",
+    "mod_section_cta_full"
+  ],
+  "custom1": [
+    "mod_section_texte_image_gauche",
+    "mod_section_4_icones",
+    "mod_section_process"
+  ],
+  "custom2": [
+    "mod_section_blog_list",
+    "mod_section_newsletter"
+  ],
+  "galerie": [
+    "mod_section_galerie_grid",
+    "mod_section_parallax_texte"
+  ]
+}

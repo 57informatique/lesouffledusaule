@@ -1,0 +1,32 @@
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#0b1120;color:#e5e7eb}
+a{color:#38bdf8;text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap-1200{max-width:1200px;margin:0 auto;padding:0 16px}
+.site-header{position:sticky;top:0;z-index:50;background:#020617;border-bottom:1px solid #1f2937}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+.logo{font-weight:700;font-size:1.1rem}
+.main-nav a{margin-left:16px;font-size:.9rem;color:#e5e7eb}
+.main-nav a:hover{color:#38bdf8}
+.hero{position:relative;min-height:80vh;display:flex;align-items:center;justify-content:center;color:#fff;background:linear-gradient(135deg,#020617,#111827)}
+.hero-overlay{position:absolute;inset:0;background:radial-gradient(circle at top,#0ea5e9 0,transparent 50%)}
+.hero-content{position:relative;padding:80px 0}
+.hero h1{font-size:2.6rem;margin-bottom:12px}
+.hero p{max-width:540px;font-size:1rem;margin-bottom:20px}
+.btn-primary{display:inline-block;padding:10px 20px;border-radius:999px;background:#0ea5e9;color:#0f172a;font-weight:600}
+.section{padding:60px 0}
+.section h2{font-size:1.8rem;margin-bottom:8px}
+.section hr{border:0;border-top:1px solid #1f2937;margin:8px 0 16px}
+.section-2cols .section-inner{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px}
+.col-text p{margin-bottom:12px;font-size:.95rem;color:#cbd5f5}
+.col-media .media-placeholder{background:#020617;border-radius:16px;border:1px dashed #334155;padding:60px 20px;text-align:center;color:#64748b}
+.section-pricing .pricing-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;margin-top:24px}
+.section-pricing .card{background:#020617;border-radius:16px;border:1px solid #1f2937;padding:20px}
+.section-pricing .price{font-size:1.6rem;font-weight:700;margin:8px 0 12px;color:#22c55e}
+.section-pricing ul{list-style:none;padding:0;margin:0}
+.section-pricing li{font-size:.9rem;color:#cbd5f5;margin-bottom:6px}
+.site-footer{border-top:1px solid #1f2937;padding:16px 0;margin-top:40px;font-size:.8rem;color:#9ca3af}
+@media (max-width:768px){
+  .section-2cols .section-inner{grid-template-columns:1fr}
+  .hero{min-height:70vh}
+  .hero h1{font-size:2rem}
+}

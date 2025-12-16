@@ -1,0 +1,105 @@
+{
+    "site": {
+        "https": "https:\/\/",
+        "domain": "cms.57informatique.fr",
+        "company_name": "Entreprise Démo",
+        "company_slug": "entreprise_demo",
+        "tagline": "Votre partenaire pour vos projets extérieurs et bien-être",
+        "address_line1": "18 Rue de",
+        "postal_code": "57400",
+        "city": "Buhl-lorraine",
+        "country": "France",
+        "phone": "0623753007",
+        "mobile": "",
+        "email": "contact@le-souffle-du-saule.fr",
+        "email_admin": "contact@le-souffle-du-saule.fr",
+        "logo": "\/assets\/img\/logo.png",
+        "logo_mail": "\/assets\/img\/logo-mail.jpg",
+        "contact_photo": "https:\/\/images.unsplash.com\/photo-1525134479668-1bee5c7c6845?auto=format&fit=crop&w=600&q=80",
+        "facebook": "",
+        "linkedin": "",
+        "youtube": "",
+        "instagram": "",
+        "pinterest": "",
+        "google_analytics_id": "",
+        "facebook_pixel": "",
+        "cookie_name": "master_framework_demo",
+        "google_maps_api_key": "",
+        "google_maps_lat": "",
+        "google_maps_lng": "",
+        "ml_mentions_legales": false,
+        "ml_cookies": false,
+        "ml_cgv": false,
+        "ml_rgpd": false,
+        "siren": "",
+        "ape": "",
+        "tva": ""
+    },
+    "theme": {
+        "site_header": "header_topbar",
+        "home_hero": "hero_image",
+        "theme_mode": "light",
+        "font_pair": "pair1"
+    },
+    "contact_form": {
+        "fields": [
+            "email",
+            "telephone",
+            "adresse",
+            "cp",
+            "ville",
+            "sujet",
+            "message"
+        ]
+    },
+    "pages": [
+        {
+            "id": "home",
+            "label": "Accueil",
+            "url": "\/",
+            "type": "internal",
+            "show_desktop": true,
+            "show_mobile": true
+        },
+        {
+            "id": "galerie",
+            "label": "Galerie",
+            "url": "\/galerie.php",
+            "type": "internal",
+            "show_desktop": true,
+            "show_mobile": true
+        },
+        {
+            "id": "contact",
+            "label": "Contact",
+            "url": "\/contact.php",
+            "type": "internal",
+            "show_desktop": true,
+            "show_mobile": true
+        },
+        {
+            "id": "mentions",
+            "label": "Mentions légales",
+            "url": "\/mentions-legales.php",
+            "type": "internal",
+            "show_desktop": false,
+            "show_mobile": false
+        },
+        {
+            "id": "modules",
+            "label": "Modules",
+            "url": "\/modules.php",
+            "type": "internal",
+            "show_desktop": false,
+            "show_mobile": false
+        },
+        {
+            "id": "modules-grid",
+            "label": "Grille modules",
+            "url": "\/modules-grid.php",
+            "type": "internal",
+            "show_desktop": false,
+            "show_mobile": false
+        }
+    ]
+}
